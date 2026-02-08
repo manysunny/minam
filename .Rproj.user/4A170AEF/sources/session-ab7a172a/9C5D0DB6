@@ -1,0 +1,32 @@
+{
+    "id": "9C5D0DB6",
+    "path": "C:/R_directory/LDH/LDH.qmd",
+    "project_path": "LDH.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1769745790239.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "2390:9807",
+        "cursorPosition": "453,0",
+        "scrollLine": "469",
+        "chunk_output_type": "console"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1770482970,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1770482970700,
+    "read_only": false,
+    "read_only_alternatives": []
+}

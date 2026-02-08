@@ -1,0 +1,496 @@
+---
+title: "To All The Boys I've Loved Before"
+author: "갈아만든 ldH🍐"
+format: 
+    dashboard: 
+        logo: NETFLIX_logo.png
+        nav-buttons: 
+            - icon: heart-arrow
+              href: https://www.instagram.com/lee_many_sunny/
+            - icon: heart
+              href: https://blog.naver.com/all_poem169
+            - icon: arrow-through-heart
+              href: mailto:ldh0821@snu.ac.kr
+        orientation: rows
+        scrolling: true
+---
+
+# 개관
+
+## Row1 : Title
+
+내가 사랑했던 모든 남자들에게
+
+## Row2 :
+
+### column1
+
+영화 포스터 삽입
+
+### column2 :
+
+#### Row1
+
+이 대시보드를 만들게 된 배경
+
+#### Row2
+
+대시보드 제작을 통해 얻고 싶은 점
+
+## Row3 : 주의사항
+
+저의 취향에 대한 객관적인 비평 또는 비판? 그런건 원하지 않습니다. 무조건적인 존중 및 박수갈채.. 그리고 일방적이고 편향적인 칭찬 부탁드립니다.
+
+# 2018\~2022년
+
+## Row1 : Title
+
+2018\~2022년 (a.k.a. K-학창시절...\^\_\^)
+
+## Row2 : Tab card {.tabset}
+
+### 갑
+
+:::::: card
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍. 서해번쩍.
+:::
+:::::
+::::::
+
+:::: card
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+::::
+
+### 을
+
+:::::: card
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍! 서해번쩍!
+:::
+:::::
+::::::
+
+:::: card
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+::::
+
+### 병
+
+:::::: card
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍! 서해번쩍! ⚡
+:::
+:::::
+::::::
+
+:::: card
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+::::
+
+# 2023년\~현재
+
+## Row1 : Title
+
+2023\~현재
+
+## Row2 : Tab card {.tabset}
+
+### 정
+
+:::::: card
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍. 서해번쩍.
+:::
+:::::
+::::::
+
+:::: card
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+::::
+
+### 무
+
+:::::: card
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍! 서해번쩍!
+:::
+:::::
+::::::
+
+:::: card
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+::::
+
+### 기
+
+:::::: card
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍! 서해번쩍! ⚡
+:::
+:::::
+::::::
+
+:::: card
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+::::
+
+# 논외
+
+## Row1 : Title
+
+※논외
+
+## Row2 : details
+
+논외인 이유 : \~\~\~
+
+## Row3 : Tab card
+
+### 경
+
+::::::: {.card title="경"}
+::::: columns
+::: {.column width="30%"}
+#### 대표 사진
+
+![](images/hong-gil-dong.jpg){width="50%"}
+:::
+
+::: {.column width="70%"}
+#### 기본 정보
+
+-   **이름**: 홍길동\
+-   **생년월일**: 2000-01-01\
+-   **소속**: 동해번쩍. 서해번쩍.
+:::
+:::::
+
+------------------------------------------------------------------------
+
+::: panel-tabset
+## 그를 좋아한 이유
+
+-   포인트1
+-   포인트2
+
+## 내가 뽑은 최고의 사진 Top3
+
+-   사진1
+-   사진2
+
+## 내가 뽑은 최고의 영상 Top3
+
+-   영상1
+-   영상2
+
+## 그와 관련된 이슈들…
+
+-   이슈1
+-   이슈2
+:::
+:::::::
+
+# 그들의 고향...
+
+## Row1 : Title
+
+미남을 배출한 그곳은 어디인가?
+
+## Row2 : Interactive Map
+
+```{r}
+#| label: map-popup-setup
+#| echo: false
+#| message: false
+#| warning: false
+#| include: false
+
+library(dplyr)
+library(htmltools)
+
+# ✅ 꽝 이미지(공통)
+loser_img <- "images/figure3.jpg"
+
+# ✅ 당첨(미남) 7명: SG1_NM 기준으로 매칭
+#    아래 SG1_NM 값 7개만 너가 원하는 지역명으로 교체하면 됨
+winners <- tibble::tribble(
+  ~SG1_NM,       ~man_label, ~img,
+  "대전광역시",  "갑",       "images/man1.jpg",
+  "서울특별시",  "을",       "images/man2.jpg",
+  "부산광역시",  "병",       "images/man3.jpg",
+  "인천광역시",  "정",       "images/man4.jpg",
+  "광주광역시",  "무",       "images/man5.jpg",
+  "울산광역시",  "기",       "images/man6.jpg",
+  "세종특별자치시","경",     "images/man7.jpg"
+)
+
+```
+
+```{r}
+#| label: map-data-load
+#| echo: false
+#| message: false
+#| warning: false
+#| include: false
+
+library(sf)
+library(leaflet)
+
+SIGUN <- st_read("C:/SNU/2025-1/RemoteSensing/RS_LAB/250516/SIGUN/SIGUN.shp", options = "ENCODING=CP949")
+SIGUN <- st_transform(SIGUN, crs = 4326)
+sido_shp <- st_read("C:/SNU/2025-1/RemoteSensing/RS_LAB/final_project/sido_2024.shp", options = "ENCODING=UTF-8")
+sido_shp <- st_simplify(sido_shp, dTolerance = 100)
+sido_shp <- st_transform(sido_shp, crs = 4326)
+```
+
+```{r}
+#| label: map-popup-html
+#| echo: false
+#| message: false
+#| warning: false
+#| include: false
+
+SIGUN2 <- SIGUN %>%
+  left_join(winners, by = "SG1_NM") %>%
+  mutate(
+    is_winner = !is.na(man_label),
+
+    # winner면 man 이미지, 아니면 꽝 이미지
+    image_url = ifelse(is_winner, img, loser_img),
+
+    # 팝업 문구: SG1_NM 자동 반영 + 엔터(<br>)
+    popup_text = ifelse(
+      is_winner,
+      paste0("<b>", SG1_NM, "의 아들</b><br>", man_label, "!"),
+      paste0("<b>", SG1_NM, "의 아들을 제보 받습니다. ☎️")
+    ),
+
+    # 팝업 HTML: 문구 + 이미지
+    popup_html = paste0(
+      "<div style='text-align:center; min-width:220px;'>",
+      "<div style='font-size:16px; line-height:1.35; margin-bottom:8px;'>",
+      popup_text,
+      "</div>",
+      "<img src='", image_url, 
+      "' style='width:220px; max-width:100%; border-radius:12px; border:1px solid #ddd;' data-external='1'>",
+      "</div>"
+    )
+  )
+
+```
+
+```{r}
+#| title: "미남의 고향을 찾아보세요!🔎"
+#| echo: false
+#| warning: false
+#| message: false
+#| as-is: true
+
+leaflet(SIGUN2) %>%
+  addProviderTiles(providers$Esri.WorldGrayCanvas) %>%
+  
+  addPolygons(
+    color = "#666666",
+    weight = 0.5,
+    fillColor = "#F0F0F0",
+    fillOpacity = 0.6,
+    popup = ~popup_html,  # ✅ SIGUN2에 있는 팝업 사용
+    highlightOptions = highlightOptions(
+      color = "red", weight = 4, bringToFront = TRUE
+    )
+  ) %>%
+  
+  addPolygons(
+    data = sido_shp,
+    color = "#000000",
+    weight = 2.5,
+    fill = FALSE
+  )
+```
